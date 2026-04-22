@@ -1,0 +1,14 @@
+2026-04-22T13:21:27 | INFO     | ============================================================
+2026-04-22T13:21:27 | INFO     | MLOps Signal Pipeline — Job Started
+2026-04-22T13:21:27 | INFO     | Input: data.csv | Config: config.yaml | Output: metrics.json
+2026-04-22T13:21:27 | INFO     | ============================================================
+2026-04-22T13:21:27 | INFO     | Config loaded and validated | version=v1 | seed=42 | window=5
+2026-04-22T13:21:27 | INFO     | Random seed set: 42
+2026-04-22T13:21:27 | INFO     | Dataset loaded | rows=10000 | columns=['open', 'high', 'low', 'close', 'volume']
+2026-04-22T13:21:27 | INFO     | Rolling mean computed | window=5 | NaN rows (first 4 excluded from signal)=4
+2026-04-22T13:21:27 | INFO     | Signal generated | valid_rows=9996 | signal_1_count=4951 | signal_0_count=5045 | signal_rate=0.4953
+2026-04-22T13:21:27 | INFO     | Metrics written to: metrics.json
+2026-04-22T13:21:27 | INFO     | ------------------------------------------------------------
+2026-04-22T13:21:27 | INFO     | Job completed successfully
+2026-04-22T13:21:27 | INFO     | rows_processed=10000 | signal_rate=0.4953 | latency_ms=18
+2026-04-22T13:21:27 | INFO     | ============================================================

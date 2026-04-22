@@ -1,0 +1,16 @@
+2026-04-22T13:22:00 | INFO     | ============================================================
+2026-04-22T13:22:00 | INFO     | MLOps Signal Pipeline — Job Started
+2026-04-22T13:22:00 | INFO     | Input: missing.csv | Config: config.yaml | Output: test_error.json
+2026-04-22T13:22:00 | INFO     | ============================================================
+2026-04-22T13:22:00 | INFO     | Config loaded and validated | version=v1 | seed=42 | window=5
+2026-04-22T13:22:00 | INFO     | Random seed set: 42
+2026-04-22T13:22:00 | ERROR    | Pipeline failed: FileNotFoundError: Input file not found: missing.csv
+Traceback (most recent call last):
+  File "/home/claude/mlops-task/run.py", line 212, in main
+    df = load_dataset(args.input, logger)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/mlops-task/run.py", line 101, in load_dataset
+    raise FileNotFoundError(f"Input file not found: {input_path}")
+FileNotFoundError: Input file not found: missing.csv
+2026-04-22T13:22:00 | INFO     | Metrics written to: test_error.json
+2026-04-22T13:22:00 | INFO     | ============================================================
